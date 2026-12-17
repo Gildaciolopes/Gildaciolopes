@@ -40,10 +40,10 @@ FONT = "ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
 ROWS = [
     ("head", "Gildaciolopes@github", ""),
     ("sep", "", ""),
-    ("kv", "Cargo", "Desenvolvedor Full-Stack Pleno"),
-    ("kv", "Exp", "+4 anos"),
-    ("kv", "Empresa", "Visao Coop"),
-    ("kv", "Edu", "ADS (cursando) + Tecnico Eletronica"),
+    ("kv", "Role", "Software Engineer & AI Engineer"),
+    ("kv", "Exp", "4+ years"),
+    ("kv", "Company", "Visao Coop"),
+    ("kv", "Edu", "Systems Analysis & Dev (ongoing) + Electronics Technician"),
     ("gap", "", ""),
     ("sec", "Stack", ""),
     ("kv", "Front", "React, Next.js, React Native, Typescript"),
@@ -53,9 +53,9 @@ ROWS = [
     ("kv", "Infra", "Docker, Nginx, AWS"),
     ("gap", "", ""),
     ("sec", "Highlights", ""),
-    ("bullet", "Foco em Web & Mobile de ponta a ponta", ""),
+    ("bullet", "End-to-end Web & Mobile focus", ""),
     ("bullet", "Portfolio: gildacio.com", ""),
-    ("bullet", "Comunidade: Servidor dos Programadores", ""),
+    ("bullet", "Community: Servidor dos Programadores", ""),
 ]
 
 
