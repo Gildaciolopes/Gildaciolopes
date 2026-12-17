@@ -42,7 +42,7 @@ ROWS = [
     ("sep", "", ""),
     ("kv", "Role", "Software Engineer & AI Engineer"),
     ("kv", "Exp", "4+ years"),
-    ("kv", "Company", "Visao Coop"),
+    ("kv", "Company", "Xeno Technology"),
     ("kv", "Edu", "Systems Analysis & Dev (ongoing) + Electronics Technician"),
     ("gap", "", ""),
     ("sec", "Stack", ""),
