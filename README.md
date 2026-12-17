@@ -20,6 +20,12 @@
 
 <br>
 
+<h3><code>Gildaciolopes@github ~ $ cat now.md</code></h3>
+
+<img src="./now-card.svg" width="860" alt="Now: building Sentinela and ble-sensor-node, learning English, open to Software Engineer and AI Engineer roles and freelance" />
+
+<br><br>
+
 <h3><code>Gildaciolopes@github ~ $ ./links.sh</code></h3>
 
 <div>

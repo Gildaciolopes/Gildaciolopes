@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="294" viewBox="0 0 860 294" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#111722"/><stop offset="1" stop-color="#0d1117"/></linearGradient></defs>
+<rect width="860" height="294" rx="12" fill="url(#bg)"/>
+<rect x="0.5" y="0.5" width="859" height="293" rx="12" fill="none" stroke="#30363d"/>
+<line x1="0" y1="30" x2="860" y2="30" stroke="#30363d"/>
+<circle cx="20" cy="15.0" r="5" fill="#ff5f56"/>
+<circle cx="36" cy="15.0" r="5" fill="#ffbd2e"/>
+<circle cx="52" cy="15.0" r="5" fill="#27c93f"/>
+<text x="430" y="19" fill="#7d8590" text-anchor="middle" font-size="12">Gildaciolopes@github: ~$ cat now.md</text>
+<g opacity="0"><text x="26" y="58" fill="#58a6ff" font-weight="bold">~ Building</text><animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.00s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="8 0" to="0 0" dur="0.35s" begin="0.00s" fill="freeze"/></g>
+<g opacity="0"><text x="26" y="79" fill="#39d353">&#8226;</text><text x="42" y="79" fill="#c9d1d9">Sentinela: open-source cold-chain monitoring for small businesses</text><animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.15s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="8 0" to="0 0" dur="0.35s" begin="0.15s" fill="freeze"/></g>
+<g opacity="0"><text x="42" y="100" fill="#8b949e" font-size="12">ESP32-S3 firmware in C++ · on-device anomaly detection · NestJS + Next.js · AI-written diagnoses</text><animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.30s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="8 0" to="0 0" dur="0.35s" begin="0.30s" fill="freeze"/></g>
+<g opacity="0"><text x="26" y="121" fill="#39d353">&#8226;</text><text x="42" y="121" fill="#c9d1d9">ble-sensor-node: C++17 protocol for reliable BLE transfers, ESP32 to iPhone (SwiftUI)</text><animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.45s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="8 0" to="0 0" dur="0.35s" begin="0.45s" fill="freeze"/></g>
+<g opacity="0"><text x="26" y="150" fill="#58a6ff" font-weight="bold">~ Learning</text><animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.60s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="8 0" to="0 0" dur="0.35s" begin="0.60s" fill="freeze"/></g>
+<g opacity="0"><text x="26" y="171" fill="#39d353">&#8226;</text><text x="42" y="171" fill="#c9d1d9">English, every day</text><animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.75s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="8 0" to="0 0" dur="0.35s" begin="0.75s" fill="freeze"/></g>
+<g opacity="0"><text x="26" y="200" fill="#58a6ff" font-weight="bold">~ Open to</text><animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.90s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="8 0" to="0 0" dur="0.35s" begin="0.90s" fill="freeze"/></g>
+<g opacity="0"><text x="26" y="221" fill="#39d353">&#8226;</text><text x="42" y="221" fill="#c9d1d9">Software Engineer (Web, Mobile or C++) and AI Engineer roles</text><animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="1.05s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="8 0" to="0 0" dur="0.35s" begin="1.05s" fill="freeze"/></g>
+<g opacity="0"><text x="26" y="242" fill="#39d353">&#8226;</text><text x="42" y="242" fill="#c9d1d9">Freelance: websites, apps and AI agents</text><animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="1.20s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="8 0" to="0 0" dur="0.35s" begin="1.20s" fill="freeze"/></g>
+<line x1="0" y1="264" x2="860" y2="264" stroke="#30363d"/>
+<text x="20" y="283" fill="#7d8590">Gildaciolopes@github:~$ <tspan fill="#c9d1d9">cat now.md</tspan></text>
+<rect x="293" y="271" width="8" height="14" fill="#c9d1d9"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.51;1" dur="1s" repeatCount="indefinite"/></rect>
+</svg>

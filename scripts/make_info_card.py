@@ -51,6 +51,7 @@ ROWS = [
     ("kv", "Mobile", "Expo, React Native, SwiftUI"),
     ("kv", "Database", "PostgreSQL, MongoDB, Prisma, TypeORM"),
     ("kv", "AI", "LangChain, LangGraph, RAG, MCP, Langfuse, Claude API"),
+    ("kv", "Embedded", "C++17, ESP32, BLE, Wi-Fi, MQTT, sensors"),
     ("kv", "Infra", "Docker, Nginx, AWS"),
     ("gap", "", ""),
     ("sec", "Highlights", ""),
