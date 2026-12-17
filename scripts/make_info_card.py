@@ -55,7 +55,7 @@ ROWS = [
     ("gap", "", ""),
     ("sec", "Highlights", ""),
     ("bullet", "End-to-end Web & Mobile focus", ""),
-    ("bullet", "Portfolio: gildacio.com", ""),
+    ("bullet", "Building AI agents with MCP + RAG, traced in Langfuse", ""),
     ("bullet", "Community: Servidor dos Programadores", ""),
 ]
 
